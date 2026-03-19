@@ -1,0 +1,377 @@
+﻿<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		<title>Trucking Register - Home</title>
+		<meta name="description" content="Trucking Register">
+		<meta name="author" content="Trucking Register">
+		
+		<!-- Mobile Meta -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+		
+		<!-- Put favicon.ico and apple-touch-icon(s).png in the images folder -->
+	    <link rel="shortcut icon" href="images/favicon.ico">
+		    	
+		<!-- CSS StyleSheets -->
+		<link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,700,800&amp;amp;subset=latin,latin-ext">
+		<link rel="stylesheet" href="css/font-awesome.min.css">
+		<link rel="stylesheet" href="css/animate.css">
+		<link rel="stylesheet" href="css/prettyPhoto.css">
+		<link rel="stylesheet" href="css/slick.css">
+		<link rel="stylesheet" href="rs-plugin/css/settings.css">
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<!--[if lt IE 9]
+	    	<link rel="stylesheet" href="css/ie.css">
+	    	<script type="text/javascript" src="js/html5.js"></script>
+	   [endif]-->
+
+
+		<!-- Skin style (** you can change the link below with the one you need from skins folder in the css folder **) -->
+		<link rel="stylesheet" href="css/skins/default.css">
+	
+	</head>
+	<body>
+	    
+	    <!-- site preloader start -->
+	    <div class="page-loader">
+	    	<div class="loader-in"></div>
+	    </div>
+	    <!-- site preloader end -->
+	    
+	    <div class="pageWrapper">
+		    
+
+
+			<!-- Header Start -->
+			<div id="headWrapper" class="clearfix">
+		    	
+		    	<!-- top bar start -->
+		    	<div class="top-bar">
+				    <div class="container">
+						<div class="row">
+							<div class="cell-5">
+							    <ul>
+								    <li><a href="mailto:info@truckingregister.com?subject=About Trucking Register"><i class="fa fa-envelope"></i>info@TruckingRegister.com</a></li>
+								    <li><span><i class="fa fa-phone"></i> Call Us: +1 (816) 256-4460</span></li>
+							    </ul>
+							</div>
+						</div>
+				    </div>
+			    </div>
+			    <!-- top bar end -->
+			    
+			    <!-- Logo, global navigation menu and search start -->
+			    <header class="top-head" data-sticky="true">
+				    <div class="container">
+					    <div class="row">
+					    	<div class="logo cell-3">
+						    	<a href="home.html"></a>
+						    </div>
+						    <div class="cell-9 top-menu">
+							    
+							    <!-- top navigation menu start -->
+							    <nav class="top-nav mega-menu">
+								    <ul>
+								      <li class="selected"><a href="home.html"><i class="fa fa-home"></i><span>Home</span></a>
+									      
+								      </li>
+								      <li><a href="complete.html"><i class="fa fa-book"></i><span>"TR Complete"</span></a>
+			
+								      </li>
+								      <li><a href="stateselect.html"><i class="fa fa-book"></i><span>"State Select"</span></a>
+								      		
+								      </li>
+								      <li><a href="interstateonly.html"><i class="fa fa-book"></i><span>"Interstate Only"</span></a>
+								      		
+								      </li>
+								      <li><a href="updates.html"><i class="fa fa-book"></i><span>"Updates"</span></a>
+								      		
+								      </li>
+								      <li><a href="#"><i class="fa fa-info"></i><span>Details<b class="menu-hint success">New</b></span></a>
+								      		<ul>
+										      <li><a href="gallery.html">Sample Screens</a></li>
+										      <li><a href="infoprovided.html">Information Provided</a></li>
+										      <li><a href="faq.html">FAQ's</a></li> 
+											  <li><a href="subscribe.html">Free Newsletter</a></li>
+									      </ul>
+								      </li>
+								      <li><a href="trial.html"><i class="fa fa-download"></i><span>Trial</span></a>
+								      		
+								      </li>
+								    </ul>
+							    </nav>
+							    <!-- top navigation menu end -->
+							    
+							   
+							</div>
+					    </div>
+				    </div>
+			    </header>
+			    <!-- Logo, Global navigation menu and search end -->
+			    
+			</div>
+			<!-- Header End -->
+			
+			<!-- Content Start -->
+			<div id="contentWrapper">
+<!-- SLIDER STARTS XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX SLIDER STARTS XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->				
+				<!-- Revolution slider start -->
+				<div class="tp-banner-container">
+				   <img alt="" src="images/slider/slider-0/s1play3a.jpg">
+					<div class="tp-banner">
+						<ul>
+<!-- XXXXXXXXXXXXXXX Put right-side-slider pic in line 125 XXXXXXXXXXXXXXXXXXXXXX -->
+							 <li data-transition="fade" data-slotamount="7">
+								<img alt="" src="images/slider/dummy.png" data-lazyload="images/slider/slider-0/s1play3.jpg" data-duration="1000" data-ease="Linear.easeNone">
+								<div class="caption shadowed lfb customout ltt" data-y="155" data-x="-150" data-speed="600" data-start="1300" data-easing="Power4.easeOut" data-customout="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:0.75;scaleY:0.75;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
+								data-splitin="none"
+								data-splitout="none"
+								data-elementdelay="0.01"
+								data-endelementdelay="0.1"
+								data-endspeed="500"
+								data-endeasing="Power4.easeIn"> <!--<img alt="" src="images/slider/slider-0/s-i-1.png"> --> </div>-->
+								<div class="caption shadowed lfb customout ltt" data-y="185" data-x="30" data-speed="600" data-start="1700" data-easing="Power4.easeOut" data-customout="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:0.75;scaleY:0.75;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
+								data-splitin="none"
+								data-splitout="none"
+								data-elementdelay="0.01"
+								data-endelementdelay="0.1"
+								data-endspeed="500"
+								data-endeasing="Power4.easeIn"> <!-- <img alt="" src="images/slider/slider-0/s-i-2.png"> --> </div>
+								<div class="caption shadowed lfb customout ltt" data-y="227" data-x="150" data-speed="600" data-start="2100" data-easing="Power4.easeOut" data-customout="x:0;y:0;z:0;rotationX:0;rotationY:0;rotationZ:0;scaleX:0.75;scaleY:0.75;skewX:0;skewY:0;opacity:0;transformPerspective:600;transformOrigin:50% 50%;"
+								data-splitin="none"
+								data-splitout="none"
+								data-elementdelay="0.01"
+								data-endelementdelay="0.1"
+								data-endspeed="500"
+								data-endeasing="Power4.easeIn"> <!-- <img alt="" src="images/slider/slider-0/s-i-3.png"> --> </div>
+							<!--<div class="caption lfl large-text tp-resizeme witTxt" style="text-transform: uppercase" data-x="480" data-y="200" data-speed="600" data-start="2500" data-easing="Power4.easeOut" -->
+								
+								
+								<div class="caption lfl large-title tp-resizeme witTxt" style="font-size:40px" data-x="80" data-y="75" data-speed="100" data-start="10" data-easing="Power4.easeOut"
+								
+											data-splitin="chars"
+											data-splitout="chars"
+											data-elementdelay="0.05"
+											data-endelementdelay="0.05"
+											data-endspeed="300"
+											data-endeasing="Power1.easeOut"
+								>Filter U.S.</div>
+								<div class="caption lfl large-title tp-resizeme witTxt" style="font-size:40px" data-x="80" data-y="125" data-speed="100" data-start="10" data-easing="Power4.easeOut"
+											data-splitin="chars"
+											data-splitout="chars"
+											data-elementdelay="0.05"
+											data-endelementdelay="0.05"
+											data-endspeed="300"
+											data-endeasing="Power1.easeOut"
+								>Trucking Companies</div>
+																<div class="caption lfl large-title tp-resizeme witTxt" style="font-size:40px" data-x="80" data-y="175" data-speed="100" data-start="10" data-easing="Power4.easeOut"
+											data-splitin="chars"
+											data-splitout="chars"
+											data-elementdelay="0.05"
+											data-endelementdelay="0.05"
+											data-endspeed="300"
+											data-endeasing="Power1.easeOut"
+								>For The Ones You want.</i></div>
+
+					</div>
+				</div>
+				<!-- Revolution slider end -->
+				<!-- Welcome Box start -->
+				<div class="welcome">
+					<div class="container">
+						<!-- <h3 class="center block-head"><span class="main-color">Filter </span>Every Truck Fleet In Your State or Nationwide</h3>-->
+						<h3 class="center block-head">Create, view, print, and export your own custom trucking lists</h3>
+						<!--<p class="margin-bottom-0"> --> <p>Download US DOT information on every trucking company in your state or nationwide.  Then search it by key company characteristics to build laser-targetted propect lists.  Trucking Register covers up to 1.7 million companies in the US (and Canada and Mexico) that legally operate on US roads.  Choose a company dataset, below.</p>
+					</div>
+				</div>
+				<!-- Welcome Box end -->
+				<!-- Services boxes style 1 start -->
+				<!--<div class="gry-bg">-->
+					<div class="container">
+						<div class="row">
+							<div class="cell-3 service-box-1 fx"> <!-- data-animate="fadeInUp" data-animation-delay="0"> -->
+								<div class="box-top">
+									<!--<i class="fa fa-truck"></i>-->
+									<h3><span>All Companies: Nationwide</span><br>TR - Complete</h3>
+									<p>Download the 1.7 million companies with US DOT Numbers.  The ultimate computerized trucking directory, list maker, and look-up tool.  All other products are subsets of this one.</p>
+									</br>
+<div align="center"><h4>$495.00</h4></div>
+									<a class="more-btn" href="complete.html">Learn More / Buy</a>
+								</div>
+							</div>
+							<div class="cell-3 service-box-1 fx"> <!-- data-animate="fadeInUp" data-animation-delay="0"> -->
+								<div class="box-top">
+									<!--<i class="fa fa-truck"></i>-->
+									<h3><span>All Companies: 1-2 States</span><br>State Select</h3>
+									<p>Work in just one state, or two? Pick them and download
+every carrier headquartered there. Same as TR Complete, but for the smaller area you select.</p><br>
+<div align="center"><h4>$159.95 per state.</h4></div>
+									<a class="more-btn" href="stateselect.html">Learn More / Buy</a>
+								</div>
+							</div>
+							<div class="cell-3 service-box-1 fx"> <!-- data-animate="fadeInUp" data-animation-delay="0"> -->
+								<div class="box-top">
+									<!--<i class="fa fa-truck"></i>-->
+									<h3><span>Just Long Haul: Nationwide</span><br>Interstate Only</h3>
+									<p>Get just the 260,000 companies with Motor Carrier Numbers. &nbsp; This is the choice of insurance agents and other professionals focused on long-distance trucking or insurance information.</p></br>
+<div align="center"><h4>$159.95</h4></div>
+									<a class="more-btn" href="interstateonly.html">Learn More / Buy</a>
+								</div><br>
+							</div>
+							<div class="cell-3 service-box-1 fx"> <!-- data-animate="fadeInUp" data-animation-delay="0"> -->
+								<div class="box-top">
+									<!--<i class="fa fa-truck"></i>-->
+									<h3><span>Existing Customers</span><br>Updates - 40% Off</h3>
+									<p>If you've purchased one of the products to the left in the last 18 months, update it or switch to 
+									another for 40% off first time prices.</p>
+									<a class="more-btn" href="updates.html">Go To Updates Page</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				<!-- </div> -->
+				<!-- Services boxes style 1 end -->
+				<!-- Responsive Design start -->
+				<div class="sectionWrapper">
+					<div class="container">
+						<div class="row">
+							<div class="cell-8">
+								<!-- <div class="fx" data-animate="fadeInLeft">-->
+									<h3 class="block-head">Why Trucking Register?</h3>
+									<p>Whether you market to the trucking industry or use its services, Trucking Register is the tool you need.</p>
+									<ul class="list prim list-ok">
+										<li><!--<li class="fx" data-animate="fadeInLeft" data-animation-delay="0">-->100% US DOT information</li>
+										<li><!--<li class="fx" data-animate="fadeInLeft" data-animation-delay="0">-->Powerful software</li>
+										<li><!--<li class="fx" data-animate="fadeInLeft" data-animation-delay="0">-->Free support</li>
+										<li><!--<li class="fx" data-animate="fadeInLeft" data-animation-delay="0">-->One time purchase, no committing to subscription</li>
+										<li><!--<li class="fx" data-animate="fadeInLeft" data-animation-delay="0">-->40% discount for repeat customers</li>
+									</ul>
+									<br>
+									<p><b>Trucking Register is for Windows computers only.</b></p>
+								<!-- </div> -->
+								<!-- Responsive Web Design end -->
+								</div>
+							<!-- right devices image start -->
+							<div class="cell-4 fx" data-animate="flipInX">
+								<div class="padd-top-25 center">
+									<img alt="" src="images/big logo.png">
+								</div>
+							</div>
+							<!-- right devices image end -->
+						</div>
+					</div>
+				</div>
+				<!-- Responsive Design end -->
+			<!-- Content End -->
+	<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->		
+			<!-- Footer start -->
+		    <footer id="footWrapper">
+		    	<div class="footer-top">
+				    <div class="container">
+					    <div class="row">
+							<!-- about/contact footer cell start -->
+					    	<div class="cell-3">
+								<h3 class="block-head">About</h3>
+								<p>Created 20 years ago to find and qualify trucking companies for hauling freight, Trucking Register quickly evolved into a resource for a wide range of trucking professionals, including equipment vendors, lenders, and insurance advisors.
+							    <h3 class="block-head">Get in Touch</h3>
+							    <ul>
+								    <li class="footer-contact"><i class="fa fa-home"></i><span>PO Box 16922, Kansas City, MO 64133</span></li>
+								    <li class="footer-contact"><i class="fa fa-globe"></i><span><a href="mailto:info@truckingregister.com?subject=About Trucking Register">info@truckingregister.com</a></span></li>
+								    <li class="footer-contact"><i class="fa fa-phone"></i><span>(816) 256-4460</span></li>
+							    </ul>
+						    </div>
+						    <!-- about/contact footer cell end -->
+					    	<!-- main menu footer cell start -->
+						    <div class="cell-3">
+							    <h3 class="block-head">Main Menu</h3>
+							    <ul class="footer-menu">
+								    <ul>
+								      <li><a href="home.html"><span>Home</span></a></li>
+								      <li class="selected"><a href="complete.html"><span>"TR Complete"</span></a></li>
+								      <li><a href="stateselect.html"><span>"State Select"</span></a></li>
+								      <li><a href="interstateonly.html"><span>"Interstate Only"</span></a></li>
+								      <li><a href="updates.html"><span>"Updates"</span></a></li>
+								      <!-- <li><a href="#"><span>Details<b class="menu-hint success">New</b></span></a> -->
+								      		<ul>
+										      <li><a href="gallery.html">Sample Screens</a></li>
+										      <li><a href="infoprovided.html">Information Provided</a></li>
+										      <li><a href="faq.html">FAQ's</a></li> 
+											  <li><a href="subscribe.html">Free Newsletter</a></li>
+											</ul>
+								      </li>
+								       <li><a href="trial.html"><span>Trial</span></a></li>
+								    </ul>
+							    </ul>
+						    </div>
+							<!-- main menu footer cell ends -->
+					    	<div class="cell-3">
+ 						    </div>
+						</div>
+				    </div>	
+			    </div>
+			    <!-- footer bottom bar start -->
+			    <div class="footer-bottom">
+				    <div class="container">
+			    		<div class="row">
+				    		<!-- footer copyrights left cell -->
+				    		<div class="copyrights cell-5">&copy; Copyright <b>Trucking Register</b> 2015. All rights reserved.  <img alt="" src="images/us.jpg"></div>
+			    		</div>
+				    </div>
+			    </div>
+			    <!-- footer bottom bar end -->
+		    </footer>
+		    <!-- Footer end -->
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->		
+			<!-- Back to top Link -->
+			<div id="to-top" class="main-bg"><span class="fa fa-chevron-up"></span></div>
+	    </div>
+
+	    <!-- Load JS siles -->	
+		<script type="text/javascript" src="js/jquery.min.js"></script>
+	    
+	    <!-- Waypoints script -->
+		<script type="text/javascript" src="js/waypoints.min.js"></script>
+		
+		<!-- SLIDER REVOLUTION SCRIPTS  -->
+		<script type="text/javascript" src="rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+		<script type="text/javascript" src="rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+		
+		<!-- Animate numbers increment -->
+		<script type="text/javascript" src="js/jquery.animateNumber.min.js"></script>
+		
+		<!-- slick slider carousel -->
+		<script type="text/javascript" src="js/slick.min.js"></script>
+		
+		<!-- Animate numbers increment -->
+		<script type="text/javascript" src="js/jquery.easypiechart.min.js"></script>
+		
+		<!-- PrettyPhoto script -->
+		<script type="text/javascript" src="js/jquery.prettyPhoto.js"></script>
+		
+		<!-- Share post plugin script -->
+		<script type="text/javascript" src="js/jquery.sharrre.min.js"></script>
+		
+		<!-- Product images zoom plugin -->
+		<script type="text/javascript" src="js/jquery.elevateZoom-3.0.8.min.js"></script>
+		
+		<!-- Input placeholder plugin -->
+		<script type="text/javascript" src="js/jquery.placeholder.js"></script>
+				
+		<!-- Tweeter API plugin -->
+		<script type="text/javascript" src="js/twitterfeed.js"></script>
+		
+		<!-- Flickr API plugin -->
+		<script type="text/javascript" src="js/jflickrfeed.min.js"></script>
+
+		<!-- MailChimp plugin -->
+		<script type="text/javascript" src="js/mailChimp.js"></script>
+
+		<!-- NiceScroll plugin -->
+		<script type="text/javascript" src="js/jquery.nicescroll.min.js"></script>
+		
+		<!-- general script file -->
+		<script type="text/javascript" src="js/script.js"></script>
+
+	</body>
+</html>

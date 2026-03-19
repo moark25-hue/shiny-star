@@ -1,0 +1,57 @@
+!======================================================================
+! CITIES25.DCT  -  Data Dictionary for Cities Within 25 Miles
+! Clarion 9.1 (SoftVelocity)
+! Copy this into your project's DCT or use as a standalone dictionary.
+!======================================================================
+
+! ---- TABLE: CTY_File ----
+! Driver : TOPSPEED
+! File   : CITIES_25MI.TPS
+! Prefix : CTY
+
+CTY_File  FILE,DRIVER('TOPSPEED'),NAME('CITIES_25MI'),PRE(CTY),BINDABLE,THREAD
+KeyZip      KEY(CTY:ZIP),NOCASE,OPT           ! Primary - lookup by ZIP
+KeyDist     KEY(CTY:DISTANCE),OPT             ! Sort by distance
+KeyCity     KEY(CTY:STATE,CTY:CITY),NOCASE,OPT ! Sort by State+City
+RECORD        RECORD
+CTY:ZIP         STRING(5)     ! ZIP Code
+CTY:CITY        STRING(30)    ! City name
+CTY:STATE       STRING(2)     ! State abbreviation (MO or KS)
+CTY:LAT         REAL          ! Latitude  (IEEE double)
+CTY:LON         REAL          ! Longitude (IEEE double)
+CTY:DISTANCE    REAL          ! Distance in miles from ZIP 64133
+              .
+            .
+
+!----------------------------------------------------------------------
+! FIELD NOTES
+!----------------------------------------------------------------------
+! CTY:ZIP       - 5-digit ZIP code, stored as STRING (leading zeros safe)
+! CTY:CITY      - City name, space-padded to 30 chars
+! CTY:STATE     - 2-char state code: 'MO' or 'KS'
+! CTY:LAT       - Decimal degrees, e.g. 39.0028
+! CTY:LON       - Decimal degrees, e.g. -94.5072  (negative = West)
+! CTY:DISTANCE  - Miles from origin 64133, e.g. 13.28
+!                 Origin record (64133) has DISTANCE = 0
+
+!----------------------------------------------------------------------
+! USEFUL ACCESS PATTERNS
+!----------------------------------------------------------------------
+! All records sorted by distance (nearest first):
+!   SET(CTY_File, KeyDist)
+!   LOOP ; NEXT(CTY_File) ; IF ERRORCODE() THEN BREAK. ; END
+
+! Lookup a specific ZIP:
+!   CTY:ZIP = '64055'
+!   SET(KeyZip, KeyZip)
+!   NEXT(CTY_File)
+!   IF ERRORCODE() OR CTY:ZIP <> '64055' THEN ... not found ... END
+
+! All Missouri records:
+!   CTY:STATE = 'MO' ; CTY:CITY = ''
+!   SET(KeyCity, KeyCity)
+!   LOOP
+!     NEXT(CTY_File)
+!     IF ERRORCODE() OR CTY:STATE <> 'MO' THEN BREAK.
+!     ... process MO record ...
+!   END

@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+<html>
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		<title>Subscibe</title>
+		<meta name="description" content="EXCEPTION – Responsive Business HTML Template">
+		<meta name="author" content="EXCEPTION">
+		
+		<!-- Mobile Meta -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+		
+		<!-- Put favicon.ico and apple-touch-icon(s).png in the images folder -->
+	    <link rel="shortcut icon" href="images/favicon.ico">
+		    	
+		<!-- CSS StyleSheets -->
+		<link rel="stylesheet" href="http://fonts.googleapis.com/css?family=Open+Sans:400,300,700,800&amp;amp;subset=latin,latin-ext">
+		<link rel="stylesheet" href="css/font-awesome.min.css">
+		<link rel="stylesheet" href="css/animate.css">
+		<link rel="stylesheet" href="css/prettyPhoto.css">
+		<link rel="stylesheet" href="css/slick.css">
+		<link rel="stylesheet" href="rs-plugin/css/settings.css">
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<!--[if lt IE 9]>
+	    	<link rel="stylesheet" href="css/ie.css">
+	    	<script type="text/javascript" src="js/html5.js"></script>
+	    <![endif]-->
+
+		
+		<!-- Skin style (** you can change the link below with the one you need from skins folder in the css folder **) -->
+		<link rel="stylesheet" href="css/skins/default.css">
+	
+	</head>
+	<body>
+	    
+	    <!-- site preloader start -->
+	    <div class="page-loader">
+	    	<div class="loader-in"></div>
+	    </div>
+	    <!-- site preloader end -->
+	    
+	    <div class="pageWrapper">
+		    
+
+
+			<!-- Header Start -->
+			<div id="headWrapper" class="clearfix">
+		    	
+		    	<!-- top bar start -->
+		    	<div class="top-bar">
+				    <div class="container">
+						<div class="row">
+							<div class="cell-5">
+							    <ul>
+								    <li><a href="mailto:info@truckingregister.com?subject=About Trucking Register"><i class="fa fa-envelope"></i>info@TruckingRegister.com</a></li>
+								    <li><span><i class="fa fa-phone"></i> Call Us: +1 (816) 256-4460</span></li>
+
+							    </ul>
+							</div>
+							
+						</div>
+				    </div>
+			    </div>
+			    <!-- top bar end -->
+			    
+			    <header class="top-head" data-sticky="true">
+				    <div class="container">
+					    <div class="row">
+					    	<div class="logo cell-3">
+						    	<a href="home.html"></a>
+						    </div>
+						    <div class="cell-9 top-menu">
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->							
+							    <!-- top navigation menu start -->
+							    <nav class="top-nav mega-menu">
+								    <ul>
+								      <li><a href="home.html"><i class="fa fa-home"></i><span>Home</span></a></li>
+								      <li><a href="complete.html"><i class="fa fa-book"></i><span>"TR Complete"</span></a></li>
+								      <li><a href="stateselect.html"><i class="fa fa-book"></i><span>"State Select"</span></a></li>
+								      <li><a href="interstateonly.html"><i class="fa fa-book"></i><span>"Interstate Only"</span></a></li>
+								      <li><a href="updates.html"><i class="fa fa-book"></i><span>"Updates"</span></a></li>
+								      <li class="selected"><a href="#"><i class="fa fa-info"></i><span>Details<b class="menu-hint success">New</b></span></a>
+								      		<ul>
+										      <li><a href="gallery.html">Sample Screens</a></li>
+										      <li><a href="infoprovided.html">Information provided</a></li>
+										      <li><a href="faq.html">FAQ's</a></li>
+											  <li class="selected"><a href="subscribe.html">Free Newsletter</a></li>
+											</ul>
+								      </li>
+								      <li><a href="trial.html"><i class="fa fa-download"></i><span>Trial</span></a></li>
+								    </ul>
+							    </nav>
+							    <!-- top navigation menu end -->
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->								    
+
+
+							</div>
+					    </div>
+				    </div>
+			    </header>
+			</div>
+			<!-- Header End -->
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->
+			
+			<!-- Content Start -->
+			<div id="contentWrapper">
+				<div class="page-title title-1">
+					<div class="container">
+						<div class="row">
+							<div class="cell-12">
+								<h1 class="fx" data-animate="fadeInLeft">What Just Happened?<span></span></h1>
+							</div>
+						</div>
+					</div>
+				</div>
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->				
+				<div class="sectionWrapper">
+					<div class="container">
+	
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->				
+						
+		    			<div class="padd-bottom-50">
+						
+								<div class="cell-4 fx" data-animate="fadeInLeft">
+								<div align="center"><h3 class="bold main-color">You are invited</h3></div
+			    				<p>... to subscribe to our free monthly Email about changes in the number of trucking operations.  "Company Counts" provides a consistent snapshot of market size and direction.</p>  
+								<ul>
+									<li><a href="https://secure.campaigner.com/CSB/Public/Form.aspx?fid=867992"><span><u>Click to provide email address and first name</u></span></a></li>
+								</ul>
+			    			</div>
+					
+			    			
+			    			<div class="cell-8 fx" data-animate="fadeInRight">
+							<img alt="" src="images/companycounts.jpg">
+	</br>
+				    			</div>
+		    			</div>
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->				
+					</div>
+				</div>
+			</div>
+			<!-- Content End -->
+			
+			    <!-- footer bottom bar start -->
+			    <div class="footer-bottom">
+				    <div class="container">
+			    		<div class="row">
+				    		<!-- footer copyrights left cell -->
+				    		<div class="copyrights cell-5">&copy; Copyright <b>Trucking Register</b> 2015. All rights reserved.  <img alt="" src="images/us.jpg"></div>
+			    		</div>
+				    </div>
+			    </div>
+			    <!-- footer bottom bar end -->
+		    </footer>
+		    <!-- Footer end -->
+<!-- XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX -->				    
+		    <!-- Back to top Link -->
+	    	<div id="to-top" class="main-bg"><span class="fa fa-chevron-up"></span></div>
+	    	
+	    </div>
+	    
+
+	    <!-- Load JS siles -->	
+ 		<script type="text/javascript" src="js/jquery.min.js"></script>
+	    
+	    <!-- Waypoints script -->
+		<script type="text/javascript" src="js/waypoints.min.js"></script>
+		
+		<!-- SLIDER REVOLUTION SCRIPTS  -->
+		<script type="text/javascript" src="rs-plugin/js/jquery.themepunch.tools.min.js"></script>
+		<script type="text/javascript" src="rs-plugin/js/jquery.themepunch.revolution.min.js"></script>
+		
+		<!-- Animate numbers increment -->
+		<script type="text/javascript" src="js/jquery.animateNumber.min.js"></script>
+		
+		<!-- slick slider carousel -->
+		<script type="text/javascript" src="js/slick.min.js"></script>
+		
+		<!-- Animate numbers increment -->
+		<script type="text/javascript" src="js/jquery.easypiechart.min.js"></script>
+		
+		<!-- PrettyPhoto script -->
+		<script type="text/javascript" src="js/jquery.prettyPhoto.js"></script>
+		
+		<!-- Share post plugin script -->
+		<script type="text/javascript" src="js/jquery.sharrre.min.js"></script>
+		
+		<!-- Product images zoom plugin -->
+		<script type="text/javascript" src="js/jquery.elevateZoom-3.0.8.min.js"></script>
+		
+		<!-- Input placeholder plugin -->
+		<script type="text/javascript" src="js/jquery.placeholder.js"></script>
+		
+		<!-- Tweeter API plugin -->
+		<script type="text/javascript" src="js/twitterfeed.js"></script>
+		
+		<!-- Flickr API plugin -->
+		<script type="text/javascript" src="js/jflickrfeed.min.js"></script>
+
+		<!-- MailChimp plugin -->
+		<script type="text/javascript" src="js/mailChimp.js"></script>
+		
+		<!-- NiceScroll plugin -->
+		<script type="text/javascript" src="js/jquery.nicescroll.min.js"></script>
+		
+		<!-- general script file -->
+		<script type="text/javascript" src="js/script.js"></script>
+	</body>
+</html>
